@@ -13,7 +13,8 @@ alvr_system_info.workspace = true
 bytemuck = { version = "1", features = ["derive"] }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
-settings-schema = { git = "https://github.com/alvr-org/settings-schema-rs", rev = "676185f" }
+# settings-schema = { git = "https://github.com/alvr-org/settings-schema-rs", rev = "676185f" }
+settings-schema = { path = "../../../settings-schema-rs/settings-schema" }
 
 [build-dependencies]
 alvr_filesystem.workspace = true

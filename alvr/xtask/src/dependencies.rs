@@ -403,7 +403,7 @@ pub fn build_android_deps(
         .unwrap();
     cmd!(
         sh,
-        "cargo install --git https://github.com/zarik5/cargo-apk cargo-apk"
+        "cargo install --git https://github.com/zmerp/cargo-apk cargo-apk"
     )
     .run()
     .unwrap();
